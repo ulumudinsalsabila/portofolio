@@ -185,7 +185,7 @@ export default function GitHubActivity() {
         </div>
 
         {/* Contribution Graph Placeholder */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.6 }}
@@ -219,7 +219,7 @@ export default function GitHubActivity() {
             </div>
             <span>More</span>
           </div>
-        </motion.div>
+        </motion.div> */}
       </div>
     </section>
   )
