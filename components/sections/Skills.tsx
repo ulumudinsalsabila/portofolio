@@ -125,7 +125,7 @@ export default function Skills() {
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             Technical Skills
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Comprehensive expertise across the full stack with focus on modern frontend technologies
           </p>
         </motion.div>
@@ -183,8 +183,8 @@ export default function Skills() {
                 className="space-y-2"
               >
                 <div className="flex justify-between text-sm">
-                  <span className="text-text-primary">{skill.name}</span>
-                  <span className="text-accent-blue">{skill.level}%</span>
+                  <span className="text-foreground">{skill.name}</span>
+                  <span className="text-accent">{skill.level}%</span>
                 </div>
                 <div className="w-full bg-white/10 rounded-full h-2">
                   <motion.div

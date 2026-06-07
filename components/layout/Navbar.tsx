@@ -76,10 +76,10 @@ export default function Navbar() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1 * index }}
                 onClick={() => scrollToSection(item.href)}
-                className={`text-sm font-medium transition-colors hover:text-accent-blue ${
+                className={`text-sm font-medium transition-colors hover:text-accent ${
                   activeSection === item.href.substring(1)
-                    ? 'text-accent-blue'
-                    : 'text-text-secondary'
+                    ? 'text-accent'
+                    : 'text-secondary-foreground'
                 }`}
               >
                 {item.name}
@@ -93,7 +93,7 @@ export default function Navbar() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.3 }}
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-text-primary p-2"
+            className="md:hidden text-foreground p-2"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </motion.button>
@@ -114,10 +114,10 @@ export default function Navbar() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.05 * index }}
                 onClick={() => scrollToSection(item.href)}
-                className={`block w-full text-left py-2 px-4 text-sm font-medium transition-colors hover:text-accent-blue hover:bg-white/5 ${
+                className={`block w-full text-left py-2 px-4 text-sm font-medium transition-colors hover:text-accent hover:bg-white/5 ${
                   activeSection === item.href.substring(1)
-                    ? 'text-accent-blue bg-white/5'
-                    : 'text-text-secondary'
+                    ? 'text-accent bg-white/5'
+                    : 'text-secondary-foreground'
                 }`}
               >
                 {item.name}

@@ -54,14 +54,14 @@
     @apply border-border;
   }
   body {
-    @apply bg-bg-dark text-text-primary;
+    @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
 }
 
 @layer components {
   .glass-morphism {
-    @apply bg-card-dark/80 backdrop-blur-md border border-white/10;
+    @apply bg-card/80 backdrop-blur-md border border-white/10;
   }
   
   .gradient-text {
@@ -81,15 +81,15 @@
   }
   
   .card-glow {
-    @apply transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-accent-blue/20;
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-accent/20;
   }
   
   .timeline-line {
-    @apply absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-accent-blue via-blue-400 to-accent-blue;
+    @apply absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-accent via-blue-400 to-accent;
   }
   
   .timeline-dot {
-    @apply absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-accent-blue rounded-full border-4 border-bg-dark;
+    @apply absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-accent rounded-full border-4 border-background;
     animation: pulse-glow 2s ease-in-out infinite;
   }
 }

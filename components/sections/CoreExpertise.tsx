@@ -37,8 +37,8 @@ const ExpertiseTag = ({ text, icon: Icon, delay, size = "normal" }: {
       }}
       className={`${sizeClasses[size]} glass-morphism rounded-full flex items-center gap-2 card-glow cursor-pointer`}
     >
-      <Icon className="text-accent-blue" size={size === "large" ? 24 : size === "small" ? 16 : 20} />
-      <span className="text-text-primary font-medium">{text}</span>
+      <Icon className="text-accent" size={size === "large" ? 24 : size === "small" ? 16 : 20} />
+      <span className="text-foreground font-medium">{text}</span>
     </motion.div>
   )
 }
@@ -83,7 +83,7 @@ export default function CoreExpertise() {
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             Core Expertise
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Specialized skills and competencies that drive enterprise solutions
           </p>
         </motion.div>
@@ -109,31 +109,31 @@ export default function CoreExpertise() {
           className="mt-20 grid md:grid-cols-3 gap-8"
         >
           <div className="glass-morphism p-6 rounded-xl text-center card-glow">
-            <div className="w-16 h-16 bg-accent-blue/10 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Monitor className="text-accent-blue" size={32} />
+            <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <Monitor className="text-accent" size={32} />
             </div>
-            <h3 className="text-xl font-bold text-text-primary mb-2">Frontend Excellence</h3>
-            <p className="text-text-secondary text-sm">
+            <h3 className="text-xl font-bold text-foreground mb-2">Frontend Excellence</h3>
+            <p className="text-secondary-foreground text-sm">
               Building responsive, performant, and scalable user interfaces with modern frameworks
             </p>
           </div>
 
           <div className="glass-morphism p-6 rounded-xl text-center card-glow">
-            <div className="w-16 h-16 bg-accent-blue/10 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Server className="text-accent-blue" size={32} />
+            <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <Server className="text-accent" size={32} />
             </div>
-            <h3 className="text-xl font-bold text-text-primary mb-2">System Integration</h3>
-            <p className="text-text-secondary text-sm">
+            <h3 className="text-xl font-bold text-foreground mb-2">System Integration</h3>
+            <p className="text-secondary-foreground text-sm">
               Seamless API integration and backend connectivity for enterprise applications
             </p>
           </div>
 
           <div className="glass-morphism p-6 rounded-xl text-center card-glow">
-            <div className="w-16 h-16 bg-accent-blue/10 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Zap className="text-accent-blue" size={32} />
+            <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <Zap className="text-accent" size={32} />
             </div>
-            <h3 className="text-xl font-bold text-text-primary mb-2">Performance Focus</h3>
-            <p className="text-text-secondary text-sm">
+            <h3 className="text-xl font-bold text-foreground mb-2">Performance Focus</h3>
+            <p className="text-secondary-foreground text-sm">
               Optimizing applications for speed, efficiency, and exceptional user experience
             </p>
           </div>
@@ -149,7 +149,7 @@ export default function CoreExpertise() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-accent-blue hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-medium transition-colors"
+            className="bg-accent hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-medium transition-colors"
           >
             Discuss Your Project
           </motion.button>

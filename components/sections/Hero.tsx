@@ -72,7 +72,7 @@ export default function Hero() {
       
       {/* Animated Mesh Gradient Overlay */}
       <div className="absolute inset-0">
-        <div className="absolute top-0 left-0 w-96 h-96 bg-accent-blue/20 rounded-full blur-3xl animate-float" />
+        <div className="absolute top-0 left-0 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-float" />
         <div className="absolute top-1/2 right-0 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl animate-float" style={{ animationDelay: '1s' }} />
         <div className="absolute bottom-0 left-1/2 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }} />
       </div>
@@ -106,7 +106,7 @@ export default function Hero() {
                 className="glass-morphism px-4 py-2 rounded-full flex items-center gap-2 text-sm"
               >
                 <span>{badge.icon}</span>
-                <span className="text-text-secondary">{badge.text}</span>
+                <span className="text-secondary-foreground">{badge.text}</span>
               </motion.div>
             ))}
           </motion.div>

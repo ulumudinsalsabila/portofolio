@@ -32,10 +32,10 @@ const TimelineItem = ({
       >
         <div className="flex items-start justify-between mb-4">
           <div>
-            <h3 className="text-xl font-bold text-text-primary mb-1">{company}</h3>
-            <p className="text-accent-blue font-medium">{role}</p>
+            <h3 className="text-xl font-bold text-foreground mb-1">{company}</h3>
+            <p className="text-accent font-medium">{role}</p>
           </div>
-          <div className="flex items-center gap-2 text-text-secondary text-sm">
+          <div className="flex items-center gap-2 text-secondary-foreground text-sm">
             <Calendar size={16} />
             <span>{period}</span>
           </div>
@@ -43,8 +43,8 @@ const TimelineItem = ({
         
         <ul className="space-y-2">
           {description.map((item, index) => (
-            <li key={index} className="text-text-secondary text-sm flex items-start gap-2">
-              <span className="text-accent-blue mt-1">•</span>
+            <li key={index} className="text-secondary-foreground text-sm flex items-start gap-2">
+              <span className="text-accent mt-1">•</span>
               <span>{item}</span>
             </li>
           ))}
@@ -162,7 +162,7 @@ export default function ExperienceTimeline() {
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             Experience Timeline
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Professional journey through enterprise development and system architecture
           </p>
         </motion.div>
@@ -198,19 +198,19 @@ export default function ExperienceTimeline() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
               <div className="text-3xl font-bold gradient-text mb-2">8+</div>
-              <div className="text-text-secondary text-sm">Years Experience</div>
+              <div className="text-secondary-foreground text-sm">Years Experience</div>
             </div>
             <div>
               <div className="text-3xl font-bold gradient-text mb-2">6</div>
-              <div className="text-text-secondary text-sm">Companies</div>
+              <div className="text-secondary-foreground text-sm">Companies</div>
             </div>
             <div>
               <div className="text-3xl font-bold gradient-text mb-2">50+</div>
-              <div className="text-text-secondary text-sm">Projects</div>
+              <div className="text-secondary-foreground text-sm">Projects</div>
             </div>
             <div>
               <div className="text-3xl font-bold gradient-text mb-2">15+</div>
-              <div className="text-text-secondary text-sm">Technologies</div>
+              <div className="text-secondary-foreground text-sm">Technologies</div>
             </div>
           </div>
         </motion.div>

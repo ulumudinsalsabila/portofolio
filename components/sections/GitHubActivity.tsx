@@ -21,17 +21,17 @@ const RepoCard = ({ name, description, stars, forks, language, delay }: {
     >
       <div className="flex items-start justify-between mb-4">
         <div className="flex items-center gap-3">
-          <div className="p-2 bg-accent-blue/10 rounded-lg">
-            <Github className="text-accent-blue" size={20} />
+          <div className="p-2 bg-accent/10 rounded-lg">
+            <Github className="text-accent" size={20} />
           </div>
           <div>
-            <h3 className="text-lg font-bold text-text-primary">{name}</h3>
-            <p className="text-text-secondary text-sm">{description}</p>
+            <h3 className="text-lg font-bold text-foreground">{name}</h3>
+            <p className="text-secondary-foreground text-sm">{description}</p>
           </div>
         </div>
       </div>
       
-      <div className="flex items-center gap-4 text-text-secondary text-sm mb-4">
+      <div className="flex items-center gap-4 text-secondary-foreground text-sm mb-4">
         <div className="flex items-center gap-1">
           <Star size={16} className="text-yellow-500" />
           <span>{stars}</span>
@@ -46,7 +46,7 @@ const RepoCard = ({ name, description, stars, forks, language, delay }: {
         </div>
       </div>
       
-      <button className="flex items-center gap-2 text-accent-blue hover:text-blue-400 transition-colors text-sm">
+      <button className="flex items-center gap-2 text-accent hover:text-blue-400 transition-colors text-sm">
         <ExternalLink size={16} />
         <span>View Repository</span>
       </button>
@@ -120,7 +120,7 @@ export default function GitHubActivity() {
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             GitHub Activity
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Active contributor to open source projects and enterprise solutions
           </p>
         </motion.div>
@@ -138,9 +138,9 @@ export default function GitHubActivity() {
                 <Github className="text-white" size={40} />
               </div>
               <div className="text-left">
-                <h3 className="text-2xl font-bold text-text-primary mb-1">@ulumudinsalsabila</h3>
-                <p className="text-text-secondary mb-2">Frontend Engineer & Open Source Contributor</p>
-                <div className="flex items-center gap-4 text-sm text-text-secondary">
+                <h3 className="text-2xl font-bold text-foreground mb-1">@ulumudinsalsabila</h3>
+                <p className="text-secondary-foreground mb-2">Frontend Engineer & Open Source Contributor</p>
+                <div className="flex items-center gap-4 text-sm text-secondary-foreground">
                   <div className="flex items-center gap-1">
                     <Calendar size={16} />
                     <span>Joined 2016</span>
@@ -161,7 +161,7 @@ export default function GitHubActivity() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => window.open('https://github.com/ulumudinsalsabila', '_blank')}
-              className="bg-accent-blue hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center gap-2"
+              className="bg-accent hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center gap-2"
             >
               <Github size={20} />
               Visit GitHub Profile
@@ -191,7 +191,7 @@ export default function GitHubActivity() {
           transition={{ delay: 0.8, duration: 0.6 }}
           className="glass-morphism p-6 rounded-xl"
         >
-          <h3 className="text-xl font-bold text-text-primary mb-4">Contribution Activity</h3>
+          <h3 className="text-xl font-bold text-foreground mb-4">Contribution Activity</h3>
           <div className="grid grid-cols-52 gap-1 mb-4">
             {Array.from({ length: 364 }, (_, i) => (
               <motion.div
@@ -199,7 +199,7 @@ export default function GitHubActivity() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ delay: i * 0.001, duration: 0.1 }}
-                className="w-3 h-3 bg-accent-blue/20 rounded-sm"
+                className="w-3 h-3 bg-accent/20 rounded-sm"
                 style={{
                   backgroundColor: Math.random() > 0.7 
                     ? 'rgba(59, 130, 246, 0.8)' 
@@ -210,12 +210,12 @@ export default function GitHubActivity() {
               />
             ))}
           </div>
-          <div className="flex items-center justify-between text-sm text-text-secondary">
+          <div className="flex items-center justify-between text-sm text-secondary-foreground">
             <span>Less</span>
             <div className="flex items-center gap-2">
-              <div className="w-3 h-3 bg-accent-blue/20 rounded-sm" />
-              <div className="w-3 h-3 bg-accent-blue/50 rounded-sm" />
-              <div className="w-3 h-3 bg-accent-blue/80 rounded-sm" />
+              <div className="w-3 h-3 bg-accent/20 rounded-sm" />
+              <div className="w-3 h-3 bg-accent/50 rounded-sm" />
+              <div className="w-3 h-3 bg-accent/80 rounded-sm" />
             </div>
             <span>More</span>
           </div>

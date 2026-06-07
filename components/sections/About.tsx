@@ -13,8 +13,8 @@ const FloatingSkillCard = ({ icon: Icon, title, delay }: { icon: any; title: str
       whileHover={{ scale: 1.05, y: -5 }}
       className="glass-morphism p-4 rounded-lg flex items-center gap-3 card-glow"
     >
-      <Icon className="text-accent-blue" size={24} />
-      <span className="text-text-primary font-medium">{title}</span>
+      <Icon className="text-accent" size={24} />
+      <span className="text-foreground font-medium">{title}</span>
     </motion.div>
   )
 }
@@ -25,14 +25,14 @@ const CodeBlock = ({ code, delay }: { code: string; delay: number }) => {
       initial={{ opacity: 0, x: 20 }}
       whileInView={{ opacity: 1, x: 0 }}
       transition={{ delay, duration: 0.6 }}
-      className="bg-card-dark/50 border border-white/10 rounded-lg p-4 font-mono text-sm"
+      className="bg-card/50 border border-white/10 rounded-lg p-4 font-mono text-sm"
     >
       <div className="flex items-center gap-2 mb-3">
         <div className="w-3 h-3 bg-red-500 rounded-full" />
         <div className="w-3 h-3 bg-yellow-500 rounded-full" />
         <div className="w-3 h-3 bg-green-500 rounded-full" />
       </div>
-      <pre className="text-text-secondary">
+      <pre className="text-secondary-foreground">
         <code>{code}</code>
       </pre>
     </motion.div>
@@ -107,7 +107,7 @@ const memoizedChart = React.memo(
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             About Me
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Passionate Frontend Engineer dedicated to building scalable enterprise solutions
           </p>
         </motion.div>
@@ -121,22 +121,22 @@ const memoizedChart = React.memo(
             className="space-y-6"
           >
             <div className="glass-morphism p-8 rounded-xl">
-              <h3 className="text-2xl font-bold text-text-primary mb-4">
+              <h3 className="text-2xl font-bold text-foreground mb-4">
                 Enterprise Frontend Specialist
               </h3>
-              <p className="text-text-secondary leading-relaxed mb-4">
+              <p className="text-secondary-foreground leading-relaxed mb-4">
                 I'm a Frontend Engineer with over 5 years of experience specializing in 
                 enterprise dashboards and operational systems. My expertise lies in creating 
                 scalable, performant, and user-friendly interfaces that power critical business 
                 operations across healthcare, government, and private sectors.
               </p>
-              <p className="text-text-secondary leading-relaxed mb-4">
+              <p className="text-secondary-foreground leading-relaxed mb-4">
                 I thrive on solving complex frontend challenges, from building real-time 
                 monitoring systems to implementing sophisticated data visualization components. 
                 My approach combines modern React patterns with enterprise-grade architecture 
                 principles to deliver maintainable and scalable solutions.
               </p>
-              <p className="text-text-secondary leading-relaxed">
+              <p className="text-secondary-foreground leading-relaxed">
                 Whether it's optimizing application performance for large datasets or 
                 implementing responsive designs that work seamlessly across all devices, 
                 I'm committed to delivering exceptional user experiences that drive business 
@@ -177,7 +177,7 @@ const memoizedChart = React.memo(
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8, duration: 0.6 }}
-              className="bg-card-dark/50 border border-white/10 rounded-lg p-4"
+              className="bg-card/50 border border-white/10 rounded-lg p-4"
             >
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-3 h-3 bg-red-500 rounded-full" />
@@ -185,9 +185,9 @@ const memoizedChart = React.memo(
                 <div className="w-3 h-3 bg-green-500 rounded-full" />
               </div>
               <div className="font-mono text-sm">
-                <div className="text-accent-blue">$ npm run dev</div>
-                <div className="text-text-secondary">✓ Next.js 14 server started</div>
-                <div className="text-text-secondary">✓ TypeScript compilation successful</div>
+                <div className="text-accent">$ npm run dev</div>
+                <div className="text-secondary-foreground">✓ Next.js 14 server started</div>
+                <div className="text-secondary-foreground">✓ TypeScript compilation successful</div>
                 <div className="text-green-400">✓ Ready for enterprise development</div>
               </div>
             </motion.div>

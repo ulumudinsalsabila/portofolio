@@ -25,7 +25,7 @@ const ContactInfo = ({ icon: Icon, label, value, href }: {
         <Icon className="text-accent-blue" size={24} />
       </div>
       <div>
-        <p className="text-text-secondary text-sm">{label}</p>
+        <p className="text-secondary-foreground text-sm">{label}</p>
         <p className="text-text-primary font-medium group-hover:text-accent-blue transition-colors">
           {value}
         </p>
@@ -112,7 +112,7 @@ export default function Contact() {
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             Get In Touch
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Let's discuss your project and how I can help bring your ideas to life
           </p>
         </motion.div>
@@ -126,7 +126,7 @@ export default function Contact() {
             className="space-y-6"
           >
             <div className="glass-morphism p-8 rounded-xl">
-              <h3 className="text-2xl font-bold text-text-primary mb-6">
+              <h3 className="text-2xl font-bold text-foreground mb-6">
                 Contact Information
               </h3>
               
@@ -150,10 +150,10 @@ export default function Contact() {
               transition={{ delay: 0.3, duration: 0.6 }}
               className="glass-morphism p-6 rounded-xl"
             >
-              <h4 className="text-lg font-bold text-text-primary mb-3">
+              <h4 className="text-lg font-bold text-foreground mb-3">
                 Let's Work Together
               </h4>
-              <p className="text-text-secondary text-sm leading-relaxed">
+              <p className="text-secondary-foreground text-sm leading-relaxed">
                 I'm always interested in hearing about new projects and opportunities. 
                 Whether you have a question or just want to say hi, feel free to reach out!
               </p>
@@ -167,7 +167,7 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
           >
             <div className="glass-morphism p-8 rounded-xl">
-              <h3 className="text-2xl font-bold text-text-primary mb-6">
+              <h3 className="text-2xl font-bold text-foreground mb-6">
                 Send Message
               </h3>
 
@@ -180,21 +180,21 @@ export default function Contact() {
                   <div className="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
                     <Send className="text-green-500" size={32} />
                   </div>
-                  <h4 className="text-xl font-bold text-text-primary mb-2">
+                  <h4 className="text-xl font-bold text-foreground mb-2">
                     Message Sent Successfully!
                   </h4>
-                  <p className="text-text-secondary">
+                  <p className="text-secondary-foreground">
                     Thank you for reaching out. I'll get back to you soon.
                   </p>
                 </motion.div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
-                    <label htmlFor="name" className="block text-text-primary font-medium mb-2">
+                    <label htmlFor="name" className="block text-foreground font-medium mb-2">
                       Name
                     </label>
                     <div className="relative">
-                      <User className="absolute left-3 top-1/2 transform -translate-y-1/2 text-text-secondary" size={20} />
+                      <User className="absolute left-3 top-1/2 transform -translate-y-1/2 text-secondary-foreground" size={20} />
                       <input
                         type="text"
                         id="name"
@@ -202,18 +202,18 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-text-primary placeholder-text-secondary focus:outline-none focus:border-accent-blue focus:bg-white/15 transition-colors"
+                        className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-foreground placeholder-secondary-foreground focus:outline-none focus:border-accent focus:bg-white/15 transition-colors"
                         placeholder="Your Name"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label htmlFor="email" className="block text-text-primary font-medium mb-2">
+                    <label htmlFor="email" className="block text-foreground font-medium mb-2">
                       Email
                     </label>
                     <div className="relative">
-                      <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-text-secondary" size={20} />
+                      <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-secondary-foreground" size={20} />
                       <input
                         type="email"
                         id="email"
@@ -221,18 +221,18 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-text-primary placeholder-text-secondary focus:outline-none focus:border-accent-blue focus:bg-white/15 transition-colors"
+                        className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-foreground placeholder-secondary-foreground focus:outline-none focus:border-accent focus:bg-white/15 transition-colors"
                         placeholder="your.email@example.com"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label htmlFor="message" className="block text-text-primary font-medium mb-2">
+                    <label htmlFor="message" className="block text-foreground font-medium mb-2">
                       Message
                     </label>
                     <div className="relative">
-                      <MessageSquare className="absolute left-3 top-3 text-text-secondary" size={20} />
+                      <MessageSquare className="absolute left-3 top-3 text-secondary-foreground" size={20} />
                       <textarea
                         id="message"
                         name="message"
@@ -240,7 +240,7 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         rows={5}
-                        className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-text-primary placeholder-text-secondary focus:outline-none focus:border-accent-blue focus:bg-white/15 transition-colors resize-none"
+                        className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-foreground placeholder-secondary-foreground focus:outline-none focus:border-accent focus:bg-white/15 transition-colors resize-none"
                         placeholder="Tell me about your project..."
                       />
                     </div>
@@ -251,7 +251,7 @@ export default function Contact() {
                     disabled={isSubmitting}
                     whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
                     whileTap={{ scale: isSubmitting ? 1 : 0.98 }}
-                    className="w-full bg-accent-blue hover:bg-blue-600 disabled:bg-accent-blue/50 disabled:cursor-not-allowed text-white px-6 py-4 rounded-lg font-medium transition-colors flex items-center justify-center gap-2"
+                    className="w-full bg-accent hover:bg-blue-600 disabled:bg-accent/50 disabled:cursor-not-allowed text-white px-6 py-4 rounded-lg font-medium transition-colors flex items-center justify-center gap-2"
                   >
                     {isSubmitting ? (
                       <>

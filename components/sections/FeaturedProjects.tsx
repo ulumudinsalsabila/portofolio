@@ -37,21 +37,21 @@ const ProjectCard = ({
       {/* Content */}
       <div className="relative z-10">
         <div className="flex items-start justify-between mb-4">
-          <div className="p-3 bg-accent-blue/10 rounded-lg group-hover:bg-accent-blue/20 transition-colors">
-            <Icon className="text-accent-blue" size={24} />
+          <div className="p-3 bg-accent/10 rounded-lg group-hover:bg-accent/20 transition-colors">
+            <Icon className="text-accent" size={24} />
           </div>
           {featured && (
-            <span className="px-2 py-1 bg-accent-blue/20 text-accent-blue text-xs rounded-full">
+            <span className="px-2 py-1 bg-accent/20 text-accent text-xs rounded-full">
               Featured
             </span>
           )}
         </div>
         
-        <h3 className="text-xl font-bold text-text-primary mb-2 group-hover:text-accent-blue transition-colors">
+        <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-accent transition-colors">
           {title}
         </h3>
         
-        <p className="text-text-secondary text-sm mb-4 line-clamp-3">
+        <p className="text-secondary-foreground text-sm mb-4 line-clamp-3">
           {description}
         </p>
         
@@ -59,14 +59,14 @@ const ProjectCard = ({
           {techStack.split(' • ').map((tech, index) => (
             <span
               key={index}
-              className="px-2 py-1 bg-white/10 text-text-secondary text-xs rounded-full hover:bg-accent-blue/20 hover:text-accent-blue transition-colors"
+              className="px-2 py-1 bg-white/10 text-secondary-foreground text-xs rounded-full hover:bg-accent/20 hover:text-accent transition-colors"
             >
               {tech}
             </span>
           ))}
         </div>
         
-        <div className="flex items-center gap-4 text-text-secondary hover:text-accent-blue transition-colors">
+        <div className="flex items-center gap-4 text-secondary-foreground hover:text-accent transition-colors">
           <button className="flex items-center gap-1 text-sm hover:text-accent-blue transition-colors">
             <ExternalLink size={16} />
             <span>View Project</span>
@@ -156,7 +156,7 @@ export default function FeaturedProjects() {
           <h2 className="text-3xl md:text-4xl font-bold gradient-text mb-4">
             Featured Projects
           </h2>
-          <p className="text-text-secondary max-w-2xl mx-auto">
+          <p className="text-secondary-foreground max-w-2xl mx-auto">
             Enterprise-grade applications and systems built with modern technologies and best practices
           </p>
         </motion.div>
@@ -187,7 +187,7 @@ export default function FeaturedProjects() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-accent-blue hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-medium transition-colors"
+            className="bg-accent hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-medium transition-colors"
           >
             View All Projects
           </motion.button>
