@@ -3,26 +3,13 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import CountUp from "react-countup";
-import {
-  FaCss3,
-  FaFigma,
-  FaHtml5,
-  FaJs,
-  FaReact,
-  FaWordpress,
-} from "react-icons/fa";
-import type { IconType } from "react-icons";
-import { SiFramer, SiNextdotjs } from "react-icons/si";
-import { TbBrandAdobePhotoshop, TbBrandAdobeXd } from "react-icons/tb";
 
-import Avatar from "@/components/Avatar";
 import Circles from "@/components/Circles";
 import { fadeIn } from "@/variants";
 
 type AboutInfoItem = {
   title: string;
   stage?: string;
-  icons?: IconType[];
 };
 
 type AboutDataItem = {
@@ -35,33 +22,20 @@ const aboutData: AboutDataItem[] = [
     title: "skills",
     info: [
       {
-        title: "Web Development",
-        icons: [
-          FaHtml5,
-          FaCss3,
-          FaJs,
-          FaReact,
-          SiNextdotjs,
-          SiFramer,
-          FaWordpress,
-        ],
+        title: "Frontend Development",
+        stage: "React, Next.js, TypeScript, JavaScript",
       },
       {
-        title: "UI/UX Design",
-        icons: [FaFigma, TbBrandAdobeXd, TbBrandAdobePhotoshop],
-      },
-    ],
-  },
-  {
-    title: "awards",
-    info: [
-      {
-        title: "Webby Awards - Honoree",
-        stage: "2011 - 2012",
+        title: "UI Development",
+        stage: "Tailwind CSS, shadcn/ui, Responsive Design",
       },
       {
-        title: "Adobe Design Achievement Awards - Finalist",
-        stage: "2009 - 2010",
+        title: "Integration",
+        stage: "REST API, WebSocket, Authentication",
+      },
+      {
+        title: "Tools",
+        stage: "Git, GitHub, Figma, Vercel",
       },
     ],
   },
@@ -69,33 +43,36 @@ const aboutData: AboutDataItem[] = [
     title: "experience",
     info: [
       {
-        title: "UX/UI Designer - XYZ Company",
-        stage: "2012 - 2023",
+        title: "Frontend Developer - PT Altimeda Cipta Visitama",
+        stage: "2023 - Present",
       },
       {
-        title: "Web Developer - ABC Agency",
-        stage: "2010 - 2012",
+        title: "Freelance Web Developer - iSmart Inter Global",
+        stage: "2024",
       },
       {
-        title: "Intern - DEF Corporation",
-        stage: "2008 - 2010",
-      },
-    ],
-  },
-  {
-    title: "credentials",
-    info: [
-      {
-        title: "Web Development - ABC University, LA, CA",
-        stage: "2011",
+        title: "Talent Web Developer -  PT Supernova Palapa Nusantara",
+        stage: "2021 - 2023",
       },
       {
-        title: "Computer Science Diploma - AV Technical Institute",
-        stage: "2009",
+        title: "Freelance Web Developer -  PT Reka Cipta Solusi",
+        stage: "2020 - 2021",
       },
       {
-        title: "Certified Graphic Designer - ABC Institute, Los Angeles, CA",
-        stage: "2006",
+        title: "Senior Web Developer - Moonlightech",
+        stage: "2019 - Present",
+      },
+      {
+        title: "Programmer - CV Venus Media Teknologi",
+        stage: "2016 - 2019",
+      },
+      {
+        title: "Junior Programmer - PT INDISMART CREATIVE IDEA",
+        stage: "2015 - 2016",
+      },
+      {
+        title: "Intern - Universitas Padjajaran Jatinangor",
+        stage: "2015",
       },
     ],
   },
@@ -108,16 +85,6 @@ const About = () => {
     <div className="h-full bg-primary/30 py-32 text-center xl:text-left">
       <Circles />
 
-      <motion.div
-        variants={fadeIn("right", 0.2)}
-        initial="hidden"
-        animate="show"
-        exit="hidden"
-        className="hidden xl:flex absolute bottom-0 -left-92.5"
-      >
-        <Avatar />
-      </motion.div>
-
       <div className="container mx-auto h-full flex flex-col items-center xl:flex-row gap-x-6">
         <div className="flex-1 flex flex-col justify-center">
           <motion.h2
@@ -127,18 +94,15 @@ const About = () => {
             exit="hidden"
             className="h2"
           >
-            Captivating <span className="text-accent">stories</span> birth
-            magnificent designs.
+            Turning complex <span className="text-accent">ideas</span> into meaningful experiences.
           </motion.h2>
           <motion.p
             variants={fadeIn("right", 0.4)}
             initial="hidden"
             animate="show"
-            className="max-w-125 mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0"
+            className="max-w-2xl text-justify mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0"
           >
-            10 years ago, I begin freelancing as a developer. Since then,
-            I&apos;ve done remote work for agencies, consulted for startups, and
-            collabrated on digital products for business and consumer use.
+            Over the years, I’ve worked on a variety of digital products, from enterprise systems and dashboards to POS, rostering, and business applications. I enjoy solving complex problems and transforming them into clean, intuitive, and scalable user experiences.
           </motion.p>
 
           <motion.div
@@ -150,37 +114,37 @@ const About = () => {
             <div className="flex flex-1 xl:gap-x-6">
               <div className="relative flex-1 after:w-px after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={10} duration={5} />
+                  <CountUp start={0} end={5} duration={3} suffix="+" />
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-25">
-                  Years of experience.
+                  Years of experience
                 </div>
               </div>
 
               <div className="relative flex-1 after:w-px after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={250} duration={5} />
+                  <CountUp start={0} end={20} duration={3} suffix="+" />
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-25">
-                  Satisfied clients.
+                  Projects delivered
                 </div>
               </div>
 
               <div className="relative flex-1 after:w-px after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={650} duration={5} />
+                  <CountUp start={0} end={10} duration={3} suffix="+" />
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-25">
-                  Finished projects.
+                  Technologies used
                 </div>
               </div>
 
               <div className="relative flex-1">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={8} duration={5} />
+                  ∞
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-25">
-                  Winning awards.
+                  Passion for learning
                 </div>
               </div>
             </div>
@@ -218,14 +182,6 @@ const About = () => {
                 <div className="font-light mb-2 md:mb-0">{item.title}</div>
                 <div className="hidden md:flex">-</div>
                 <div>{item.stage}</div>
-
-                <div className="flex gap-x-4">
-                  {item.icons?.map((Icon, iconI) => (
-                    <div key={iconI} className="text-2xl text-white">
-                      <Icon />
-                    </div>
-                  ))}
-                </div>
               </div>
             ))}
           </div>

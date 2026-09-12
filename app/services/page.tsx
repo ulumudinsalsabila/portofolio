@@ -30,8 +30,9 @@ const Services = () => {
               exit="hidden"
               className="mb-4 max-w-100 mx-auto lg:mx-0"
             >
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur
-              tempora eligendi, quisquam tempore sint reiciendis.
+              I help turn ideas and business requirements into modern,
+              responsive, and scalable digital products with a strong focus on
+              usability, performance, and clean implementation.
             </motion.p>
           </div>
 

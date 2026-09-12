@@ -15,9 +15,9 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "Ethan Smith | Portfolio",
+  title: "Ulumudin S | Portfolio",
   description:
-    "Ethan Smith is a Full-stack web developer with 10+ years of experience.",
+    "Ulumudin S is a Full-stack web developer with 10+ years of experience.",
   keywords: [
     "react",
     "next",

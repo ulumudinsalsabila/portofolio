@@ -1,15 +1,16 @@
 "use client";
 
 import {
-  RxCrop,
-  RxPencil2,
+  RxCode,
+  RxComponent2,
+  RxDashboard,
   RxDesktop,
-  RxReader,
-  RxRocket,
+  RxLightningBolt,
+  RxLink2,
   RxArrowTopRight,
 } from "react-icons/rx";
 import type { IconType } from "react-icons";
-import { FreeMode, Pagination } from "swiper/modules";
+import { Autoplay, FreeMode, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 import "swiper/css";
@@ -22,29 +23,40 @@ const serviceData: {
   description: string;
 }[] = [
   {
-    Icon: RxCrop,
-    title: "Branding",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    Icon: RxCode,
+    title: "Frontend Development",
+    description:
+      "Building modern, responsive, and scalable web applications using React, Next.js, TypeScript, and modern frontend technologies.",
   },
   {
-    Icon: RxPencil2,
-    title: "Design",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    Icon: RxComponent2,
+    title: "UI Implementation",
+    description:
+      "Turning designs and concepts into clean, interactive, and pixel-accurate interfaces with a strong focus on user experience.",
+  },
+  {
+    Icon: RxDashboard,
+    title: "Web App Development",
+    description:
+      "Developing functional business applications such as dashboards, rostering systems, POS platforms, admin panels, and internal tools.",
+  },
+  {
+    Icon: RxLink2,
+    title: "API Integration",
+    description:
+      "Integrating REST APIs, authentication, real-time features, and external services into seamless frontend experiences.",
+  },
+  {
+    Icon: RxLightningBolt,
+    title: "Performance Optimization",
+    description:
+      "Improving application speed, responsiveness, maintainability, and overall frontend performance.",
   },
   {
     Icon: RxDesktop,
-    title: "Development",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-  },
-  {
-    Icon: RxReader,
-    title: "Copywriting",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-  },
-  {
-    Icon: RxRocket,
-    title: "SEO",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    title: "Responsive Development",
+    description:
+      "Creating interfaces that work smoothly across desktop, tablet, and mobile devices.",
   },
 ];
 
@@ -64,20 +76,28 @@ const ServiceSlider = () => {
       pagination={{
         clickable: true,
       }}
-      modules={[FreeMode, Pagination]}
+      autoplay={{
+        delay: 3500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+      }}
+      loop
+      modules={[Autoplay, FreeMode, Pagination]}
       freeMode
       className="h-60 sm:h-85"
     >
       {serviceData.map((item, i) => (
-        <SwiperSlide key={i}>
-          <div className="bg-[rgba(65,47,123,0.15)] h-max rounded-lg px-6 py-8 flex sm:flex-col gap-x-6 sm:gap-x-0 group cursor-pointer hover:bg-[rgba(89,65,169,0.15)] transition-all duration-300">
+        <SwiperSlide key={i} className="pb-10">
+          <div className="relative overflow-hidden bg-[rgba(65,47,123,0.15)] h-full rounded-lg px-6 py-8 flex sm:flex-col gap-x-6 sm:gap-x-0 group cursor-pointer hover:bg-[rgba(89,65,169,0.15)] transition-all duration-300">
             <div className="text-4xl text-accent mb-4">
               <item.Icon aria-hidden />
             </div>
 
             <div className="mb-8">
               <div className="mb-2 text-lg">{item.title}</div>
-              <p className="max-w-87.5 leading-normal">{item.description}</p>
+              <p className="max-w-87.5 leading-normal line-clamp-3">
+                {item.description}
+              </p>
             </div>
 
             <div className="text-3xl">
@@ -85,6 +105,10 @@ const ServiceSlider = () => {
                 className="group-hover:rotate-45 group-hover:text-accent transition-all duration-300"
                 aria-hidden
               />
+            </div>
+
+            <div className="pointer-events-none invisible absolute inset-0 z-10 flex items-center rounded-lg bg-primary/95 p-6 opacity-0 transition-opacity duration-200 delay-0 group-hover:visible group-hover:opacity-100 group-hover:delay-500">
+              <p className="leading-relaxed text-white/80">{item.description}</p>
             </div>
           </div>
         </SwiperSlide>

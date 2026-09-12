@@ -1,43 +1,36 @@
-import Link from "next/link";
 import type { IconType } from "react-icons";
 import {
-  RiYoutubeLine,
+  RiDownloadLine,
   RiInstagramLine,
-  RiFacebookLine,
-  RiDribbbleLine,
   RiGithubLine,
-  RiPinterestLine,
+  RiLinkedinLine,
 } from "react-icons/ri";
 
-export const socialData: { name: string; link: string; Icon: IconType }[] = [
-  {
-    name: "YouTube",
-    link: "https://youtube.com",
-    Icon: RiYoutubeLine,
-  },
+export const socialData: {
+  name: string;
+  link: string;
+  Icon: IconType;
+  download?: string;
+}[] = [
   {
     name: "Instagram",
-    link: "https://instagram.com",
+    link: "https://www.instagram.com/ulumudin_s",
     Icon: RiInstagramLine,
   },
   {
-    name: "Facebook",
-    link: "https://facebook.com",
-    Icon: RiFacebookLine,
+    name: "LinkedIn",
+    link: "https://www.linkedin.com/in/ulumudin-salsabila/",
+    Icon: RiLinkedinLine,
   },
   {
-    name: "Dribbble",
-    link: "https://dribbble.com",
-    Icon: RiDribbbleLine,
-  },
-  {
-    name: "Pinterest",
-    link: "https://pinterest.com",
-    Icon: RiPinterestLine,
+    name: "Download CV",
+    link: "/CV%20-%20Ulumudin%20Salsabila.pdf",
+    Icon: RiDownloadLine,
+    download: "CV - Ulumudin Salsabila.pdf",
   },
   {
     name: "Github",
-    link: "https://github.com/sanidhyy/modern-portfolio",
+    link: "https://github.com/ulumudinsalsabila/",
     Icon: RiGithubLine,
   },
 ];
@@ -46,12 +39,13 @@ const Socials = () => {
   return (
     <div className="flex items-center gap-x-5 text-lg">
       {socialData.map((social, i) => (
-        <Link
+        <a
           key={i}
           title={social.name}
           href={social.link}
-          target="_blank"
-          rel="noreferrer noopener"
+          target={social.download ? undefined : "_blank"}
+          rel={social.download ? undefined : "noreferrer noopener"}
+          download={social.download}
           className={`${
             social.name === "Github"
               ? "bg-accent rounded-full p-1.25 hover:text-white"
@@ -60,7 +54,7 @@ const Socials = () => {
         >
           <social.Icon aria-hidden />
           <span className="sr-only">{social.name}</span>
-        </Link>
+        </a>
       ))}
     </div>
   );

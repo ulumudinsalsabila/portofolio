@@ -10,10 +10,11 @@ const Header = () => {
         <div className="flex flex-col lg:flex-row justify-between items-center gap-y-6 py-8">
           <Link prefetch href="/">
             <Image
-              src="/logo.svg"
-              alt="logo"
-              width={220}
-              height={48}
+              src="/ulumudin-s-logo.png"
+              alt="Ulumudin S logo"
+              width={72}
+              height={72}
+              className="h-18 w-18 object-contain"
               priority
             />
           </Link>
